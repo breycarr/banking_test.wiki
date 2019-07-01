@@ -63,3 +63,10 @@ I would like all my transactions to have a date connected to them
 Object | Message
 -|-
 Account | statement
+
+### Testing and Code Quality
+This is a passing build. All unit tests for this class can be found in the spec file.
+The tests have 100% coverage, as tested by SimpleCov.
+Tests can be run, and coverage is shown by calling `rspec` in the terminal.
+
+The code quality was confirmed to match the Ruby style guide by the Scaffolint extension for RuboCop. This can be shown by calling `rubocop` in the terminal.
